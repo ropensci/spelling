@@ -10,7 +10,7 @@ local({
   writeLines(
     c(
       "Package: testdoi",
-      "Title: Test Package with DOIs",
+      "Title: Test Package Title",
       "Version: 0.1.0",
       "Author: Test Author",
       "Language: en-US",
